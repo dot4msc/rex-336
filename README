@@ -1,0 +1,78 @@
+# 🧩 REX – Color-State Scrambler
+
+## Overview
+
+REX is an experimental project that explores the transformation of structured systems through controlled randomness.
+
+At its core, REX takes a perfectly ordered, cube-like state—where each face is uniform and predictable—and disrupts that order while preserving certain invariants. The result is a system that appears chaotic on the surface but still retains an underlying structure.
+
+This project is less about solving the cube, and more about understanding how order can be reshaped into complexity.
+
+---
+
+## Concept
+
+Inspired by the logic of a Rubik’s Cube, REX operates on a simplified abstraction:
+
+* Each face begins in a solved state (uniform color)
+* The central identity of each face is preserved
+* All other elements are redistributed randomly across the system
+
+This creates a tension between:
+
+* **Identity (centers that never change)**
+* **Entropy (everything else that does)**
+
+---
+
+## Philosophy
+
+REX treats transformation as a first-class idea.
+
+Instead of focusing on:
+
+* Optimal moves
+* Solvability
+* Efficiency
+
+It focuses on:
+
+* **State mutation**
+* **Visual unpredictability**
+* **System integrity under randomness**
+
+It asks a simple question:
+
+> How much can you change something before it stops being what it was?
+
+---
+
+## Features
+
+* Deterministic structure with non-deterministic surface states
+* Preservation of core identity (center pieces remain fixed)
+* Visual rendering using ANSI color blocks
+* Lightweight and dependency-free
+
+---
+
+## Use Cases
+
+* Conceptual exploration of systems and entropy
+* Visual experimentation in the terminal
+* Early-stage thinking for procedural generation or encryption ideas
+* Educational tool for understanding state transformation
+
+---
+
+## Disclaimer
+
+This project is experimental and conceptual.
+
+It is **not intended for cryptographic or production use** and has not been audited for security.
+
+---
+
+## License
+
+This project is licensed under the Apache License 2.0.
